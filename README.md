@@ -13,6 +13,10 @@ Portfolio: https://moetohfe.github.io/portfolio/ | LinkedIn: https://www.linkedi
 | [circuit-academy](https://github.com/moetohfe/circuit-academy) | Browser circuit simulator, 16-lesson course and Arduino sandbox | JavaScript, Three.js |
 | [Saiket_Data_Science_Internship](https://github.com/moetohfe/Saiket_Data_Science_Internship) | Telco customer churn analysis and prediction | Python, pandas, scikit-learn |
 | [Datheon_Python_Programming_Internship](https://github.com/moetohfe/Datheon_Python_Programming_Internship) | Hangman, file organizer, chatbot, with tests | Python |
-| [portfolio](https://github.com/moetohfe/portfolio) | Portfolio site, plus Princess Tower (independent 3D architecture visualization, in progress) | HTML, CSS, JavaScript, Three.js |
+| [portfolio](https://github.com/moetohfe/portfolio) | Portfolio site, plus Princess Tower with a [live 3D viewer](https://moetohfe.github.io/portfolio/princess-tower/model-hq/) (independent 3D architecture visualization, in progress) | HTML, CSS, JavaScript, Three.js |
 
-Other projects on my portfolio site (a computer vision robot, a PayPal hackathon invoicing project, a text-based Monopoly game and some in-progress work) do not have public source yet.
+## Without public source
+
+- **SmartInvoice AI**: an independently developed Python/Flask dashboard and working prototype for the PayPal AI Hackathon. [Project card](https://moetohfe.github.io/portfolio/#p-paypal) and [demo video](https://youtu.be/kmdIMZyIP9M) (unlisted). The source code is not public.
+
+A computer vision robot, a text-based Monopoly game and some in-progress work on my portfolio site also do not have public source yet.
